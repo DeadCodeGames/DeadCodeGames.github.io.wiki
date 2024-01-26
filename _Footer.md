@@ -1,0 +1,1 @@
+Founded in 2023 with ❤️  in Slovakia ・ Made by DEADCODE WEB DEV TEAM in 2023 - 2024
